@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TΞCH X 2026</title>
+    <link rel="stylesheet" href="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="head-left">
+                <img src="images/logo.png" alt="TΞCH X 2026 Logo" loading="lazy">
+                <h1>TΞCH X 2026</h1>
+            </div>
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="#event-info">EVENT INFO</a></li>
+                    <li><a href="#speakers">SPEAKERS</a></li>
+                    <li><a href="#agenda">AGENDA</a></li>
+                    <li><a href="#faqs">FAQS</a></li>
+                    <li><a href="#sponsors">SPONSORS</a></li>
+                    <li class="language-selector">
+                        <select id="languageSelect" aria-label="Select language">
+                            <option value="en">English</option>
+                            <option value="es">Español</option>
+                            <option value="fr">Français</option>
+                            <option value="ur">اردو</option>
+                        </select>
+                    </li>
+                </ul>
+            </nav>
+            <div class="button-box">
+                <button id="signinButton" aria-label="Register for TΞCH X 2026">REGISTER NOW</button>
+            </div>
+            <div class="hamburger" aria-label="Toggle mobile menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </header>
+
+        <section class="hero" data-aos="fade-up">
+            <img class="hero-blur-image parallax" data-speed="2" src="images/hero blur img.png"
+                alt="Background blur effect" loading="lazy">
+            <img class="hero-icons-image parallax" data-speed="4" src="images/hero icons img.png" alt="Hero icons"
+                loading="lazy">
+            <img class="hero-rings-image parallax" data-speed="1" src="images/hero rings icon.png"
+                alt="Hero rings effect" loading="lazy">
+
+            <div class="hero-content">
+                <h1 class="hero-title">TΞCH X 2026</h1>
+                <h3>Welcome to TechX 2026, San Francisco’s premier technology summit!</h3>
+                <p>
+                    This year, we bring together the brightest minds, pioneering startups, global innovators, and
+                    industry leaders under one roof to explore the next era of AI, cloud computing, cybersecurity,
+                    fintech, and emerging technologies.</p>
+                <div id="countdown">
+                    <center>Countdown to Event :  <span id="timer"></span></center>
+                </div>
+            </div>
+
+            <div class="hero-image-wrapper" data-aos="zoom-in">
+                <div class="hero-image-box">
+                    <div class="robot-box">
+                        <div class="robot-header"></div>
+                        <img src="images/robot1.png" alt="Futuristic robot" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Register Overlay -->
+        <div id="registerOverlay" class="register-overlay" role="dialog" aria-labelledby="register-title"
+            aria-hidden="true">
+            <div class="register-card">
+                <span id="closeRegister" class="close-btn" aria-label="Close registration form">&times;</span>
+                <h1 class="title" id="register-title">Register for <span>TΞCH X 2026</span></h1>
+                <p class="subtitle">Join innovators, creators & leaders at the biggest tech event 🚀</p>
+
+                <form class="register-form" aria-label="Registration form">
+                    <div class="input-box">
+                        <input type="text" id="fullName" required aria-required="true">
+                        <label for="fullName">Full Name</label>
+                    </div>
+                    <div class="input-box">
+                        <input type="email" id="email" required aria-required="true">
+                        <label for="email">Email</label>
+                    </div>
+                    <div class="input-box">
+                        <input type="text" id="company" required aria-required="true">
+                        <label for="company">Company / Organization</label>
+                    </div>
+                    <div class="input-box">
+                        <input type="password" id="password" required aria-required="true">
+                        <label for="password">Create Password</label>
+                    </div>
+                    <button type="submit" class="register-btn">Register Now</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Event Info Section -->
+        <section class="event-info" id="event-info" data-aos="fade-up">
+            <div class="event-info-wrapper">
+                <div class="event-about">
+                    <h2>About TΞCH X 2026</h2>
+                    <p>TΞCH X 2026 is where global innovators, startups, and tech leaders unite. Join us for 3 days of
+                        keynotes, workshops, and networking — exploring the future of Artificial Intelligence,
+                        Cybersecurity, Web3, and beyond.</p>
+                    <button class="event-btn" id="participateButton"
+                        aria-label="Participate for TΞCH X 2026">Participate for 2026</button>
+                </div>
+                <div class="event-details">
+                    <div class="detail-item" data-aos="fade-right" data-aos-delay="100">
+                        <span class="detail-label">📅 Date</span>
+                        <p>June 12–14, 2026</p>
+                    </div>
+                    <div class="detail-item" data-aos="fade-right" data-aos-delay="200">
+                        <span class="detail-label">📍 Location</span>
+                        <p>Moscone Center, San Francisco, CA</p>
+                    </div>
+                    <div class="detail-item" data-aos="fade-right" data-aos-delay="300">
+                        <span class="detail-label">👥 Attendees</span>
+                        <p>5,000+ Global Tech Leaders & Innovators</p>
+                    </div>
+                    <div class="detail-item" data-aos="fade-right" data-aos-delay="400">
+                        <span class="detail-label">💡 Topics</span>
+                        <p>AI • Cybersecurity • Startups • Web3 • Innovation</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Speakers Section -->
+        <section class="speakers" id="speakers" data-aos="fade-up">
+            <h2>Meet Our Speakers</h2>
+            <div class="speakers-grid">
+                <div class="speaker-card" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="images/speaker1.jpg" alt="Dr. Jane Smith, AI Researcher at MIT" loading="lazy">
+                    <h3>Dr. Jane Smith</h3>
+                    <p>AI Researcher, MIT</p>
+                    <div class="speaker-bio">
+                        <p>Dr. Jane Smith is a leading AI researcher at MIT, specializing in machine learning and neural
+                            networks with over 20 years of experience.</p>
+                    </div>
+                </div>
+                <div class="speaker-card" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="images/speaker2.jpg" alt="John Doe, CTO at FutureTech" loading="lazy">
+                    <h3>John Doe</h3>
+                    <p>CTO, FutureTech</p>
+                    <div class="speaker-bio">
+                        <p>John Doe leads innovation at FutureTech, driving advancements in cloud computing and scalable
+                            architectures.</p>
+                    </div>
+                </div>
+                <div class="speaker-card" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="images/speaker3.jpg" alt="Sarah Johnson, Founder at InnovateX" loading="lazy">
+                    <h3>Sarah Johnson</h3>
+                    <p>Founder, InnovateX</p>
+                    <div class="speaker-bio">
+                        <p>Sarah Johnson founded InnovateX, a startup revolutionizing Web3 technologies for
+                            decentralized applications.</p>
+                    </div>
+                </div>
+                <div class="speaker-card" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="images/speaker4.jpg" alt="Michael Lee, Cybersecurity Expert" loading="lazy">
+                    <h3>Michael Lee</h3>
+                    <p>Cybersecurity Expert</p>
+                    <div class="speaker-bio">
+                        <p>Michael Lee is a renowned cybersecurity expert, known for his work in protecting enterprises
+                            from advanced cyber threats.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Agenda Section -->
+        <section class="agenda" id="agenda" data-aos="fade-up">
+            <h2>Event Agenda</h2>
+            <div class="agenda-container">
+                <!-- Day 1 -->
+                <div class="agenda-day" data-aos="fade-up" data-aos-delay="100">
+                    <h3>Day 1 – June 12, 2026</h3>
+                    <div class="agenda-item">
+                        <span class="time">09:00 AM</span>
+                        <p class="event"><strong>Opening Keynote</strong> – Dr. Jane Smith</p>
+                    </div>
+                    <div class="agenda-item">
+                        <span class="time">11:00 AM</span>
+                        <p class="event">Panel: <strong>The Future of AI</strong></p>
+                    </div>
+                    <div class="agenda-item">
+                        <span class="time">01:00 PM</span>
+                        <p class="event">Networking Lunch</p>
+                    </div>
+                    <div class="agenda-item">
+                        <span class="time">03:00 PM</span>
+                        <p class="event">Workshop: <strong>Cybersecurity in 2026</strong></p>
+                    </div>
+                    <div class="agenda-item">
+                        <span class="time">05:00 PM</span>
+                        <p class="event">Evening Mixer</p>
+                    </div>
+                </div>
+
+                <!-- Day 2 -->
+                <div class="agenda-day" data-aos="fade-up" data-aos-delay="200">
+                    <h3>Day 2 – June 13, 2026</h3>
+                    <div class="agenda-item">
+                        <span class="time">09:00 AM</span>
+                        <p class="event">Fireside Chat: <strong>Startups & Innovation</strong></p>
+                    </div>
+                    <div class="agenda-item">
+                        <span class="time">11:00 AM</span>
+                        <p class="event">Breakout Sessions</p>
+                    </div>
+                    <div class="agenda-item">
+                        <span class="time">12:30 PM</span>
+                        <p class="event">Lunch + Expo</p>
+                    </div>
+                    <div class="agenda-item">
+                        <span class="time">02:00 PM</span>
+                        <p class="event"><strong>Keynote</strong> – John Doe</p>
+                    </div>
+                    <div class="agenda-item">
+                        <span class="time">04:00 PM</span>
+                        <p class="event">Hackathon Kickoff</p>
+                    </div>
+                </div>
+
+                <!-- Day 3 -->
+                <div class="agenda-day" data-aos="fade-up" data-aos-delay="300">
+                    <h3>Day 3 – June 14, 2026</h3>
+                    <div class="agenda-item">
+                        <span class="time">09:00 AM</span>
+                        <p class="event">Startup Pitch Competition</p>
+                    </div>
+                    <div class="agenda-item">
+                        <span class="time">11:00 AM</span>
+                        <p class="event">Workshop: <strong>Building for Web3</strong></p>
+                    </div>
+                    <div class="agenda-item">
+                        <span class="time">01:00 PM</span>
+                        <p class="event">Networking Lunch</p>
+                    </div>
+                    <div class="agenda-item">
+                        <span class="time">02:30 PM</span>
+                        <p class="event"><strong>Closing Keynote</strong> – Sarah Johnson</p>
+                    </div>
+                    <div class="agenda-item">
+                        <span class="time">04:00 PM</span>
+                        <p class="event">Awards & Closing Remarks</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQs Section -->
+<section class="faqs" id="faqs" data-aos="fade-up">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-container">
+        
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq1">
+                <span>When and where is TΞCH X 2026?</span>
+                <span class="icon">+</span>
+            </button>
+            <div class="faq-answer" id="faq1">
+                <p>The event will take place in <strong>San Francisco, California</strong>, from 
+                <strong>June 12–14, 2026</strong> at the world-renowned <strong>Moscone Center</strong>. 
+                This iconic venue is located in the heart of San Francisco, making it easily accessible with 
+                nearby hotels, restaurants, and transport facilities. Attendees can look forward to three days 
+                of innovation, networking, and knowledge-sharing in a vibrant tech hub.</p>
+            </div>
+        </div>
+
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq2">
+                <span>How can I register?</span>
+                <span class="icon">+</span>
+            </button>
+            <div class="faq-answer" id="faq2">
+                <p>Registration is simple! You can register by clicking the 
+                <strong>"REGISTER NOW"</strong> or <strong>"Participate for 2026"</strong> buttons available 
+                on this page. Early bird discounts are available until <strong>May 1, 2026</strong>. 
+                After registration, you’ll receive a confirmation email with your digital pass and further 
+                instructions. On-site registration will also be available, but seats are limited — so we 
+                recommend registering early.</p>
+            </div>
+        </div>
+
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq3">
+                <span>Who can attend the event?</span>
+                <span class="icon">+</span>
+            </button>
+            <div class="faq-answer" id="faq3">
+                <p><strong>TΞCH X 2026</strong> is designed for a wide range of audiences including industry 
+                leaders, technology professionals, entrepreneurs, startups, students, and anyone passionate 
+                about innovation and emerging technologies. Whether you are a developer looking to sharpen 
+                your skills, a startup founder seeking exposure, or a student eager to learn from global 
+                experts — this event offers something valuable for everyone.</p>
+            </div>
+        </div>
+
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq4">
+                <span>Will sessions be recorded?</span>
+                <span class="icon">+</span>
+            </button>
+            <div class="faq-answer" id="faq4">
+                <p>Yes! All keynote sessions and selected workshops will be <strong>professionally recorded</strong> 
+                and made available to registered participants after the event. Attendees will also have access 
+                to an exclusive digital library where they can rewatch talks, download slides, and explore 
+                additional resources shared by speakers. This ensures you won’t miss out, even if you’re unable 
+                to attend every session live.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+        <!-- Sponsors Section -->
+        <section id="sponsors" class="sponsors" data-aos="fade-up">
+            <h2>Our Sponsors</h2>
+            <div class="sponsors-grid">
+                <div class="sponsor-card" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="images/sponsor1.png" alt="Sponsor 1 Logo" loading="lazy">
+                    <h3>Microsoft</h3>
+                </div>
+                <div class="sponsor-card" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="images/sponsor2.png" alt="Sponsor 2 Logo" loading="lazy">
+                    <h3>AWS</h3>
+                </div>
+                <div class="sponsor-card" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="images/sponsor3.png" alt="Sponsor 3 Logo" loading="lazy">
+                    <h3>IBM</h3>
+                </div>
+                <div class="sponsor-card" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="images/sponsor4.png" alt="Sponsor 4 Logo" loading="lazy">
+                    <h3>GitHub</h3>
+                </div>
+                <div class="sponsor-card" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="images/sponsor5.png" alt="Sponsor 5 Logo" loading="lazy">
+                    <h3>Tech Crunch</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer" data-aos="fade-up">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>About Us</h3>
+                    <p>TΞCH X 2026 is the ultimate technology conference bringing together innovators, startups, and
+                        industry leaders to shape the future of digital transformation.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#event-info">Event Info</a></li>
+                        <li><a href="#speakers">Speakers</a></li>
+                        <li><a href="#agenda">Agenda</a></li>
+                        <li><a href="#faqs">FAQs</a></li>
+                        <li><a href="#sponsors">Sponsors</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-envelope"></i> info@techx2026.com</p>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-map-marker-alt"></i> San Francisco, CA</p>
+                </div>
+                <div class="footer-col newsletter">
+                    <h3>Subscribe</h3>
+                    <p>Get the latest updates, news, and event highlights directly in your inbox.</p>
+                    <form class="newsletter-form" aria-label="Newsletter subscription form">
+                        <input type="email" placeholder="Enter your email" required aria-required="true">
+                        <button type="submit" aria-label="Subscribe to newsletter"><i
+                                class="fas fa-paper-plane"></i></button>
+                    </form>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 TΞCH X. All Rights Reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
