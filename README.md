@@ -39,10 +39,8 @@ It promotes the Tech X 2026 event with modern design, smooth animations, and use
 
 ## 💻 Demo / Preview
 
-![Landing Page Preview](https://via.placeholder.com/800x400?text=Tech+X+2026+Landing+Page+Preview)
-*Replace with your actual screenshot or GIF of the landing page*
+<img width="1340" height="642" alt="image" src="https://github.com/user-attachments/assets/7aa47a6f-fa08-4b78-9db4-176c29dd1717" />
 
-**Live Demo:** *(Add link if deployed online)*
 
 ---
 
